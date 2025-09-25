@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "81484c8e4e7cee57f1b3612bb9656c5e",
+    "content-hash": "74073188c51ff4637a3f7034ed905fa9",
     "packages": [
         {
             "name": "asantibanez/laravel-eloquent-state-machines",
