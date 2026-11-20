@@ -15,6 +15,9 @@ class SalesOrderController extends Controller
         return redirect()->route('sales-orders.show', [$salesOrder]);
     }
 
+    /**
+     * Display the specified resource.
+     */
     public function show(SalesOrder $salesOrder)
     {
         $salesOrder = $salesOrder ?? SalesOrder::factory()->create();

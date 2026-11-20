@@ -9,7 +9,7 @@ use Illuminate\Database\Eloquent\Model;
 
 class SalesOrder extends Model
 {
-    /** @use HasFactory<\Database\Factories\UserFactory> */
+    /** @use HasFactory<\Database\Factories\SalesOrderFactory> */
     use HasFactory, HasStateMachines;
 
     public $stateMachines = [
