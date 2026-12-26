@@ -37,7 +37,7 @@ class SalesOrderController extends Controller
             ]);
         } catch (TransitionNotAllowedException $exception) {
             throw ValidationException::withMessages([
-                'state' => 'Transition not allowed',
+                'state' => __('Transition not allowed'),
             ]);
         }
 

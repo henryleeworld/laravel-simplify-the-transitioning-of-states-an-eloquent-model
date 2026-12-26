@@ -1,5 +1,4 @@
 @extends('layout')
-
 @section('content')
     <div class="space-y-8">
         <div class="bg-white shadow">
@@ -46,7 +45,6 @@
                     </div>
                 </dl>
             </div>
-
             <div class="p-5">
                 <div class="flex justify-end">
                     <a
@@ -57,13 +55,10 @@
                 </div>
             </div>
         </div>
-
-
         <div class="space-y-4">
             <h1 class="text-lg font-medium">
                 {{ __('Update Status') }}
             </h1>
-
             <div class="shadow bg-white rounded-lg p-6">
                 <form action="/sales-orders/{{ $salesOrder->id }}/update-status" method="post">
                     @csrf
@@ -94,7 +89,6 @@
                             </div>
                         </div>
                     </div>
-
                     <div class="pt-5">
                         <div class="flex justify-end">
                             <button type="reset" class="bg-white py-2 px-4 border border-gray-300 rounded-md shadow-sm text-sm font-medium text-gray-700">
@@ -107,9 +101,7 @@
                     </div>
                 </form>
             </div>
-
         </div>
-
         <div class="space-y-4">
             <h1 class="text-lg font-medium">
                 {{ __('Status History') }}

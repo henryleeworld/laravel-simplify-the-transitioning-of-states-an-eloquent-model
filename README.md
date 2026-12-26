@@ -1,6 +1,6 @@
-# Laravel 12 簡化 Eloquent 模型狀態的轉換
+# Laravel 13 簡化 Eloquent 模型狀態的轉換
 
-引入 asantibanez 的 laravel-eloquent-state-machines 套件來擴增簡化 Eloquent 模型狀態的轉換，每個類別都允許您註冊驗證、掛勾以及允許的轉換和狀態，從而使每個狀態機類別當在從一個狀態轉換到下一個狀態時成為唯一的真正來源。
+引入 honortaker 的 laravel-eloquent-state-machines 套件來擴增簡化 Eloquent 模型狀態的轉換，每個類別都允許您註冊驗證、掛勾以及允許的轉換和狀態，從而使每個狀態機類別當在從一個狀態轉換到下一個狀態時成為唯一的真正來源。
 
 ## 使用方式
 - 把整個專案複製一份到你的電腦裡，這裡指的「內容」不是只有檔案，而是指所有整個專案的歷史紀錄、分支、標籤等內容都會複製一份下來。
@@ -34,8 +34,8 @@ $ npm run build
 ----
 
 ## 畫面截圖
-![](https://i.imgur.com/zPZ2cZn.png)
+![](https://i.imgur.com/X9St3r3.png)
 > 每個新增的銷售訂單初始狀態是待處理
 
-![](https://i.imgur.com/vm4qLlO.png)
+![](https://i.imgur.com/51QKB5Z.png)
 > 處理的人配合實際狀況變更訂單的狀態
